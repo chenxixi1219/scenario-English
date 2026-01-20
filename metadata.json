@@ -1,0 +1,7 @@
+{
+  "name": "Scenario English Master",
+  "description": "A low-pressure, three-step progressive English training tool designed to help users regain their 'sense of use' in real-world scenarios like travel and work.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
