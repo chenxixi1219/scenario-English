@@ -17,7 +17,7 @@ View your app in AI Studio: https://ai.studio/apps/drive/19pvp5PBCrBLoWkKcOm-TJQ
    `npm install`
 2. Set the `DASHSCOPE_API_KEY` in `.env.local` to your Alibaba Cloud DashScope API key:
    ```env
-   DASHSCOPE_API_KEY=sk-4c924ffbadce4e86984155c578f8cfbb
+   DASHSCOPE_API_KEY=your_api_key_here
    ```
 3. Run the app:
    `npm run dev`

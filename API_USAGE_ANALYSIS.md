@@ -97,7 +97,7 @@
 在项目根目录创建 `.env.local` 文件：
 
 ```env
-DASHSCOPE_API_KEY=sk-4c924ffbadce4e86984155c578f8cfbb
+DASHSCOPE_API_KEY=your_api_key_here
 ```
 
 ---
